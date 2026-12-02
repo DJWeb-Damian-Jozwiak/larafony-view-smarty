@@ -1,0 +1,37 @@
+{
+    "name": "larafony/view-smarty",
+    "description": "Smarty template engine bridge for Larafony Framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["larafony", "view", "smarty", "template", "templating"],
+    "authors": [
+        {
+            "name": "Larafony Team"
+        }
+    ],
+    "require": {
+        "php": "^8.6",
+        "larafony/core": "^3.0",
+        "smarty/smarty": "^5.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Larafony\\View\\Smarty\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larafony\\View\\Smarty\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "analyse": "vendor/bin/phpstan analyse src --level=8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
